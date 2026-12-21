@@ -1,10 +1,58 @@
 export const modules = [
-  {id:'objetos', number:'01', name:'Objetos perdidos', icon:'package-search', summary:'Registro, custodia y devolución de objetos encontrados.', fields:['Descripción','Lugar','Fecha','Estado']},
-  {id:'prestamos', number:'02', name:'Préstamo de equipos', icon:'laptop', summary:'Solicitudes, entregas y devoluciones de equipos.', fields:['Equipo','Solicitante','Fecha','Estado']},
-  {id:'danos', number:'03', name:'Reporte de daños', icon:'wrench', summary:'Incidentes y seguimiento de recursos del laboratorio.', fields:['Equipo o aula','Descripción','Prioridad','Estado']},
-  {id:'accesos', number:'04', name:'Llaves y accesos', icon:'key-round', summary:'Registro de autorizaciones, entregas y retornos.', fields:['Persona','Recurso','Fecha','Estado']},
-  {id:'reservas', number:'05', name:'Reservas', icon:'calendar-days', summary:'Disponibilidad y solicitud de espacios o equipos.', fields:['Recurso','Fecha','Hora','Estado']},
-  {id:'apertura', number:'06', name:'Apertura y cierre', icon:'door-open', summary:'Registro y verificación de aperturas y cierres.', fields:['Laboratorio','Responsable','Fecha','Acción']},
-  {id:'inventario', number:'07', name:'Inventario QR', icon:'qr-code', summary:'Inventario, consulta y códigos QR de activos.', fields:['Código','Descripción','Ubicación','Estado']},
-  {id:'dashboard', number:'08', name:'Dashboard', icon:'chart-column', summary:'Indicadores e información para la toma de decisiones.', fields:['Indicador','Fuente','Período','Resultado']},
+  {
+    id: 'objetos-perdidos',
+    number: '01',
+    name: 'Objetos perdidos',
+    icon: 'package-search',
+    summary: 'Registro, búsqueda, recuperación, custodia, trazabilidad y control de vencimientos (30 días).',
+    fields: ['Descripción', 'Lugar', 'Días en custodia', 'Estado']
+  },
+  {
+    id: 'prestamos-a',
+    number: '03',
+    name: 'Préstamo de equipos A',
+    icon: 'laptop',
+    summary: 'Préstamos inmediatos, entregas, devoluciones e historial de equipos.',
+    fields: ['Equipo', 'Solicitante', 'Fecha', 'Estado']
+  },
+  {
+    id: 'prestamos-b',
+    number: '04',
+    name: 'Préstamo de equipos B',
+    icon: 'calendar-days',
+    summary: 'Reservas anticipadas, control de disponibilidad y prevención de conflictos.',
+    fields: ['Equipo', 'Fecha reserva', 'Horario', 'Estado']
+  },
+  {
+    id: 'danos',
+    number: '05',
+    name: 'Reporte anónimo de daños',
+    icon: 'wrench',
+    summary: 'Registro anónimo de fallas en equipos o aulas con código de seguimiento.',
+    fields: ['Código seguimiento', 'Laboratorio', 'Equipo', 'Estado']
+  },
+  {
+    id: 'incidencias',
+    number: '06',
+    name: 'Gestión de incidencias',
+    icon: 'clipboard-list',
+    summary: 'Clasificación por prioridad, asignación de técnicos y registro de reparaciones.',
+    fields: ['Incidencia', 'Prioridad', 'Técnico asignado', 'Estado']
+  },
+  {
+    id: 'espacios',
+    number: '07',
+    name: 'Espacios y laboratorios',
+    icon: 'door-open',
+    summary: 'Consulta de laboratorios, horarios, disponibilidad y solicitudes de uso.',
+    fields: ['Laboratorio', 'Fecha', 'Horario', 'Estado']
+  },
+  {
+    id: 'soporte',
+    number: '08',
+    name: 'Soporte técnico',
+    icon: 'headphones',
+    summary: 'Registro y seguimiento de solicitudes de asistencia de software y hardware.',
+    fields: ['Folio', 'Tipo servicio', 'Laboratorio', 'Estado']
+  }
 ]
